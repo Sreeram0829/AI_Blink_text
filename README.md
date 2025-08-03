@@ -1,12 +1,25 @@
-# React + Vite
+🔍 AI BlinkText - Smart Text Summarizer
+AI BlinkText is a sleek, modern AI-powered text summarizer that helps users condense lengthy paragraphs into clear, concise summaries in just one click. Built with React and styled using Tailwind CSS, it uses Puter.ai’s lightweight AI API to generate intelligent, real-time summaries directly in the browser — no backend required.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This tool is ideal for students, researchers, professionals, and content creators who want to quickly grasp the essence of any article, essay, report, or content without reading the full text.
 
-Currently, two official plugins are available:
+💡 Features:
+📄 Paste or type any large body of text
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+⚡ Get an instant AI-generated summary
 
-## Expanding the ESLint configuration
+🔄 Real-time AI readiness detection
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🧠 Uses puter.ai.chat() for lightweight summarization
+
+🧑‍💻 Built with React + Tailwind CSS for a modern UI
+
+💻 No server or API keys required — runs entirely in the frontend
+
+🌈 Technologies Used:
+React
+
+Tailwind CSS
+
+Puter.ai JavaScript SDK
+
